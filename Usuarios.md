@@ -1,4 +1,4 @@
-# Colección usuarios.
+# Colección Usuarios.
 ```json
 {
     "uuid": "ASDF097A9FSDHLUOIPFADA709870AFD",
