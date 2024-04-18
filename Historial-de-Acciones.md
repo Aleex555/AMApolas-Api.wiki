@@ -1,4 +1,4 @@
-# Coleccion de Historial de Acciones
+# Colección Historial de Acciones.
 ```json
 {
     "_id": "<UUID_de_la_accion>",  
