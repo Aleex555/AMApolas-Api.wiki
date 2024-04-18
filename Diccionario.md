@@ -1,4 +1,4 @@
-# Colleción diccionario
+# Colección diccionario
 
 ```json
 {
