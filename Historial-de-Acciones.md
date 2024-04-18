@@ -1,5 +1,4 @@
 # Coleccion de Historial de Acciones
-## Este es el formato de la colección
 ```json
 {
     "_id": "<UUID_de_la_accion>",  
