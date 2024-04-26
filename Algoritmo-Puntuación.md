@@ -18,7 +18,6 @@ Cada letra en el juego tiene un valor de puntos asignado que contribuye a la pun
 | h     | 4     |
 | i     | 1     |
 | j     | 8     |
-| k     | 5     |
 | l     | 1     |
 | m     | 3     |
 | n     | 1     |
@@ -30,7 +29,6 @@ Cada letra en el juego tiene un valor de puntos asignado que contribuye a la pun
 | t     | 1     |
 | u     | 1     |
 | v     | 4     |
-| w     | 4     |
 | x     | 8     |
 | y     | 4     |
 | z     | 10    |
