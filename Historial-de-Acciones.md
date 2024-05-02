@@ -12,6 +12,7 @@
       "puntuacion": "<puntuacion_asignada>"  
     }
   }
+´´´
 
 ## Acción Unirse A Partida
 ```json
