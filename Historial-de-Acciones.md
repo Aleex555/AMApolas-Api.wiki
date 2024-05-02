@@ -1,5 +1,5 @@
 # Colección Historial de Acciones.
-## Acción Enviar Palabra y Su Puntuación.
+## Palabra Válida.
 ```json
 {
     "_id": "<UUID_de_la_accion>",  
@@ -14,7 +14,7 @@
   }
 ```
 
-## Acción Unirse A Partida
+## Unirse A Partida.
 ```json
 {
   "_id": "<UUID_de_la_accion>",
@@ -25,7 +25,7 @@
 }
 ```
 
-## Acción Crear Partida
+## Crear Partida.
 ```json
 {
   "_id": "<UUID_de_la_accion>",
@@ -35,4 +35,18 @@
   "tiempoAccion": "ISODate('2024-04-15T19:55:00Z')"
 }
 ```
-  
+## Palabra Inválida.
+```json
+{
+  "_id": "<UUID_de_la_accion>",
+  "tipoAccion": "palabra_invalida",
+  "uuidJugador": "<UUID_del_jugador>",
+  "idPartida": "<UUID_de_la_partida>",
+  "tiempoAccion": "ISODate('2024-04-15T21:00:00Z')",
+  "detalleInvalidacion": {
+    "palabraIntentada": "<palabra_intento>",
+    "razon": "No existe en el diccionario"
+  }
+}
+
+```
