@@ -23,6 +23,7 @@
   "idPartida": "<UUID_de_la_partida>",
   "tiempoAccion": "ISODate('2024-04-15T20:15:00Z')"
 }
+```
 
 ## Acción Crear Partida
 ```json
@@ -33,5 +34,5 @@
   "idPartida": "<UUID_de_la_partida>",
   "tiempoAccion": "ISODate('2024-04-15T19:55:00Z')"
 }
-
+```
   
