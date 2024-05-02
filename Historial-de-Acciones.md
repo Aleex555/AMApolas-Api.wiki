@@ -19,6 +19,7 @@
 {
   "_id": "<UUID_de_la_accion>",
   "tipoAccion": "jugador_unido",
+  "nickname": "nombre_jugador",
   "uuidJugador": "<UUID_del_jugador>",
   "idPartida": "<UUID_de_la_partida>",
   "tiempoAccion": "ISODate('2024-04-15T20:15:00Z')"
