@@ -28,7 +28,6 @@
 ```json
 {
   "tipoAccion": "partida_creada",
-  "uuidCreador": "<UUID_del_creador>",
   "idPartida": "<UUID_de_la_partida>",
   "tiempoAccion": "ISODate('2024-04-15T19:55:00Z')"
 }
